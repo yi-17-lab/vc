@@ -1,0 +1,6 @@
+{
+  "name": "VibeCoder",
+  "description": "VibeCoder VC - 你的 AI，全球投资。全球开发者创造 AI 机器人，全球投资者支持你。小梦想，大世界。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
